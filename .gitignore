@@ -1,0 +1,16 @@
+# built from your own copy of the game: never commit these
+build/
+build-*/
+gen*/
+orig.exe
+orig.bin
+.venv/
+orig_*.dll
+compile_commands.json
+# what the build fetches and makes: DXMT, Mesa and their tools
+external/
+# the editor and the Finder
+.vscode/
+.DS_Store
+# the installer build (setup/macos/build_installer.sh)
+build-macos-dist/

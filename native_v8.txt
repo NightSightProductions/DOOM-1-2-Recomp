@@ -1,0 +1,2 @@
+# v8.dll's functions replaced by native C (src/v8_flags.c), at the addresses it's translated at (modules.mk).
+160cb88b0 N_v8_set_flags_from_string   # v8::V8::SetFlagsFromString(flags, length): adds --jitless

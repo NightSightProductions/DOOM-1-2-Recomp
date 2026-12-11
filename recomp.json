@@ -1,0 +1,41 @@
+{
+  "name": "DOOM12-Recomp",
+  "target": "win64",
+  "game_folder": "Ultimate Doom",
+  "game_file": "rerelease/doom.exe",
+  "env_prefix": "DOOM12",
+  "modules": [
+    {
+      "name": "sdl2",
+      "file": "SDL2.dll"
+    },
+    {
+      "name": "xaudio2_9redist",
+      "file": "xaudio2_9redist.dll"
+    },
+    {
+      "name": "cohtml.windowsdesktop",
+      "file": "cohtml.WindowsDesktop.dll"
+    },
+    {
+      "name": "renoircore.windowsdesktop",
+      "file": "RenoirCore.WindowsDesktop.dll"
+    },
+    {
+      "name": "v8",
+      "file": "v8.dll"
+    },
+    {
+      "name": "v8_libplatform",
+      "file": "v8_libplatform.dll"
+    },
+    {
+      "name": "v8_libbase",
+      "file": "v8_libbase.dll"
+    },
+    {
+      "name": "v8_zlib",
+      "file": "v8_zlib.dll"
+    }
+  ]
+}
